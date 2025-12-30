@@ -1,0 +1,366 @@
+/* GENEL AYARLAR */
+body {
+    font-family: 'Arial', sans-serif; 
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* RENKLER */
+:root {
+    --primary: #009688; 
+    --accent: #FBC02D;   
+    --dark: #263238;     
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--dark);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo img {
+    height: 75px;
+    width: 75px;       
+    border-radius: 50%; 
+    object-fit: cover;  
+    border: 2px solid white; 
+    margin-right: 10px;
+}
+
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+    
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+    
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent); 
+}
+
+/* HERO (KAPAK) */
+.hero {
+    background-image: url('img/okul-foto.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    position: relative;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 150, 136, 0.7); 
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--dark);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* ÜRÜNLER SAYFASI */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    text-align: center;
+    color: var(--dark);
+}
+
+.category-title {
+    color: var(--primary);
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* KART TASARIMI */
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+}
+
+.card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.card h3 {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: var(--dark);
+}
+
+.desc {
+    font-size: 0.9rem;
+    color: #666;
+    height: 40px; 
+}
+
+.price {
+    font-size: 1.3rem;
+    color: var(--primary);
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-whatsapp:hover {
+    background-color: #128C7E;
+}
+
+/* ALT BİLGİ */
+.info-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    background: white;
+    text-align: center;
+}
+
+footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+
+
+
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+
+.contact-info {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-info h3, .contact-form h3 {
+    color: var(--primary);
+    border-bottom: 3px solid var(--accent);
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.info-item i {
+    color: var(--primary);
+    font-size: 1.5rem;
+    margin-right: 15px;
+    width: 30px; 
+    text-align: center;
+}
+
+.map-box {
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #eee;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--dark);
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit; 
+    box-sizing: border-box; 
+    transition: 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 150, 136, 0.2);
+}
+
+.btn-submit {
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: var(--dark);
+    color: var(--accent);
+}
+
+/* MOBİL UYUM (Telefonda alt alta geçsinler) */
+@media (max-width: 768px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr; /* Tek sütuna düşür */
+    }
+}
+
+.iletisim{
+    border: #263238 2px solid;
+    border-radius: 10px;
+    background-color: #f4f6f8;
+}
+
+/* --- KATALOG ALTI SİPARİŞ ALANI --- */
+
+.order-section {
+    background-color: white; /* Kutunun rengi beyaz */
+    text-align: center;      /* Her şeyi ortala */
+    padding: 40px 20px;      /* İç boşluk */
+    margin-top: 60px;        /* Ürünlerden uzaklaşsın */
+    border-radius: 15px;     /* Köşeleri yuvarla */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Hafif gölge */
+    border: 1px solid #e0e0e0;
+}
+
+.order-section h3 {
+    color: var(--dark);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.order-section p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 1rem;
+}
+
+/* KOCAMAN WHATSAPP BUTONU */
+.btn-big-wa {
+    display: inline-block; /* Buton gibi davran */
+    background-color: #25D366; /* WhatsApp Yeşili */
+    color: white;
+    font-size: 1.2rem;       /* Yazı boyutu */
+    font-weight: bold;
+    padding: 15px 40px;      /* Butonun şişmanlığı */
+    border-radius: 50px;     /* Tam yuvarlak kenarlar */
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.4); /* Yeşilimsi gölge */
+}
+
+.btn-big-wa i {
+    margin-right: 10px; /* İkon ile yazı arası boşluk */
+    font-size: 1.4rem;
+}
+
+.btn-big-wa:hover {
+    background-color: #128C7E; /* Üzerine gelince koyu yeşil */
+    transform: translateY(-3px); /* Hafif yukarı zıplama */
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.6);
+}
